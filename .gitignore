@@ -1,0 +1,33 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Temporary files
+*.tmp
+*.log
+/tmp/
+
+# macOS system files
+.DS_Store
+
+# PDF reports (optional – you may want to keep them)
+/Desktop/news/
+*.pdf
+
+# Ollama model files (large, not needed in repo)
+~/.ollama/
+
+# IDE folders
+.vscode/
+.idea/
+
+# Backup files
+*.bak
+*.swp
